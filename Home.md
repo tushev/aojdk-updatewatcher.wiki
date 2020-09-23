@@ -1,7 +1,8 @@
+<table width="100%" style="border: none;">
+<tr border="0" style="border: none;"><td>
+<img src="https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/logo.200x189.png" style=" vertical-align: middle;">
+</td><td><h1>Welcome to Update Watcher for AdoptOpenJDK wiki!</h1> </td></tr></table>
 
-| ![logo](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/logo.200x189.png) | Welcome to the aojdk-updatewatcher wiki!  |
-| ------------- | ------------- |
- 
 If you find this app useful, stars are appreciated :) [![GitHub stars](https://img.shields.io/github/stars/tushev/aojdk-updatewatcher.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/tushev/aojdk-updatewatcher/stargazers/)
 
 
