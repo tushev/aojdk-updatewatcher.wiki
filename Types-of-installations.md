@@ -1,0 +1,28 @@
+There are two types of installations in Update Watcher:
+* **Auto-discovered installations**
+* **Manually added installations**
+
+## 🔃 Auto-discovered installations
+
+They are discovered via Windows registry and are considered volatile. 
+
+It is not possible change API parameters for them - so all auto-discovered installations are grayed out in **Configuration**.
+
+If you need to override settings for auto-discovered installation, you can also add other custom installation with the same path. 
+
+> 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
+
+## 🛠 Manually added (custom) installations
+
+Since they are non-volatile (persistent), it is possible to set API parameters for them.
+
+You can use them either to override auto-discovered installations, or to check for updates for installations that are not auto-discovered (like unzipped ones).
+
+## ❓ Usage scenario: disable one of auto-discovered installations
+
+
+
+## ❓ Usage scenario: use Most recent feature
+
+
+[See here](full-URL-of-wiki-page)
