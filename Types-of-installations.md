@@ -19,10 +19,19 @@ Since they are non-volatile (persistent), it is possible to set API parameters f
 You can use them either to override auto-discovered installations, or to check for updates for installations that are not auto-discovered (like unzipped ones).
 
 ## ❓ Usage scenario: disable one of auto-discovered installations
+> Do not forget to set **Show shadowed installations** checkbox
 
+**To disable one of auto-discovered installations:**
+1. Add custom path that corresponds to one of auto-discovered instances you want to disable
 
+Note that auto-discovered instance is now disabled (no checkmark). It is overridden by manually-added entry.
+
+2. Un-check the manual instance
+
+Now both (auto-discovered and manually added) installations will be omitted during update check.
+
+![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/unset_one_of_automatic_instances.gif)
 
 ## ❓ Usage scenario: use Most recent feature
 
-
-[See here](full-URL-of-wiki-page)
+[See here](https://github.com/tushev/aojdk-updatewatcher/wiki/Using-%22Most-recent%22-feature)
