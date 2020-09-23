@@ -1,11 +1,14 @@
+## ℹ Background information
 Since v. 2.0.0.0, it is possible to set not only certain release (i.e. `8`), but also to specify meta-versions, such as **Most recent** and **Most recent LTS**.
 
 There are two types of installations in Update Watcher:
 * **Auto-discovered installations**. They are discovered via Windows registry and are considered volatile. It is not possible change API parameters for them.
 * **Manually added installations**. Since they are non-volatile (persistent), it is possible to set API parameters for them.
 
-Thus, "Most recent" feature can be used only with **Manually added installations**.
+Thus, "Most recent" feature can be used only with **Manually added installations** - such as JAVA_HOME instance or custom directories.
 
+
+## 👉 Usage scenario
 In order to use "Most recent" feature, most likely scenario will be like:
 
 1. Make sure JAVA_HOME environment variable is set to the necessary release
