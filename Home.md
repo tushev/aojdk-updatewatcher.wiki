@@ -13,7 +13,7 @@ If you find this app useful, stars are appreciated :) [![GitHub stars](https://i
 ##
 * [Configuration on first run](https://github.com/tushev/aojdk-updatewatcher/wiki/Configuration-on-first-run)
 * [Install new JREs or JDKs](https://github.com/tushev/aojdk-updatewatcher/wiki/Install-new-JREs-or-JDKs)
-* [Types of installations](https://github.com/tushev/aojdk-updatewatcher/wiki/Types-of-installations)
+* [Types of installations - auto-discovered and manually added](https://github.com/tushev/aojdk-updatewatcher/wiki/Types-of-installations)
 
 ##
 * [❓ Usage scenario: disable one of auto-discovered installations](https://github.com/tushev/aojdk-updatewatcher/wiki/Types-of-installations#-usage-scenario-disable-one-of-auto-discovered-installations)
