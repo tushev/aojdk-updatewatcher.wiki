@@ -2,6 +2,8 @@ There are two types of installations in Update Watcher:
 * **Auto-discovered installations**
 * **Manually added installations**
 
+***
+
 ## 🔃 Auto-discovered installations
 
 They are discovered via Windows registry and are considered volatile. 
@@ -12,11 +14,29 @@ If you need to override settings for auto-discovered installation, you can also 
 
 > 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
 
+***
+
 ## 🛠 Manually added (custom) installations
 
 Since they are non-volatile (persistent), it is possible to set API parameters for them.
 
 You can use them either to override auto-discovered installations, or to check for updates for installations that are not auto-discovered (like unzipped ones).
+
+They are added by the corresponding buttons in **Configuration**:
+![buttons](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/config_lower_buttons.png)
+
+There are two types of manually-added installations:
+
+* **JAVA_HOME** environment variable - single instance. Environment variable value is queried at the time of app launch
+* Custom directories 
+
+The latter can be used, for instance, to track releases extracted from ZIP files; or to override auto-discovered installations.
+
+⚠ Please keep in mind that you have to update path manually if it changes.
+
+
+***
+
 
 ## ❓ Usage scenario: disable one of auto-discovered installations
 > Do not forget to set **Show shadowed installations** checkbox
@@ -32,6 +52,9 @@ Now both (auto-discovered and manually added) installations will be omitted duri
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/unset_one_of_automatic_instances.gif)
 
+***
+
 ## ❓ Usage scenario: use Most recent feature
 
 [See here](https://github.com/tushev/aojdk-updatewatcher/wiki/Using-%22Most-recent%22-feature)
+
