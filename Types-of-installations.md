@@ -52,10 +52,10 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 ***
 
 
-## ❓ Usage scenario: disable one of auto-discovered installations
+## ❓ Usage scenario: disable updates check for one of auto-discovered installations
 > Do not forget to set **Show shadowed installations** checkbox
 
-**To disable one of auto-discovered installations:**
+**To disable updates check for one of auto-discovered installations:**
 1. Add custom entry **with path that corresponds to one of auto-discovered instances you want to disable**. _Note that auto-discovered instance is now disabled (no checkmark). It is overridden by user-added custom entry._
 
 2. **Un-check the custom entry**. _Now both (auto-discovered and user added) installations will be omitted during update check._
