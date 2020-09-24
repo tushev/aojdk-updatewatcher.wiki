@@ -9,7 +9,7 @@ There are two types of installations in Update Watcher:
 ## 🔃 Auto-discovered installations
 
 They are discovered via Windows registry and are considered **volatile**. 
-> This is because they are constantly being discovered and their list may change without warning. It's a 100% automatic thing.
+> This is because they are constantly being discovered and their list may change without warning. It's a 100% automatic thing, and the list is computed (not stored/loaded) when needed = no place to save params safely
 
 Thus it's not possible to change API parameters for them - so all auto-discovered installations are grayed out in **Configuration**.
 
