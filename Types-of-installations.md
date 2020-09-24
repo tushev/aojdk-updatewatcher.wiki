@@ -42,13 +42,9 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 > Do not forget to set **Show shadowed installations** checkbox
 
 **To disable one of auto-discovered installations:**
-1. Add custom path that corresponds to one of auto-discovered instances you want to disable
+1. **Add custom path that corresponds to one of auto-discovered instances you want to disable**. _Note that auto-discovered instance is now disabled (no checkmark). It is overridden by manually-added entry._
 
-Note that auto-discovered instance is now disabled (no checkmark). It is overridden by manually-added entry.
-
-2. Un-check the manual instance
-
-Now both (auto-discovered and manually added) installations will be omitted during update check.
+2. **Un-check the manual instance**. _Now both (auto-discovered and manually added) installations will be omitted during update check._
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/unset_one_of_automatic_instances.gif)
 
