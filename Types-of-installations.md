@@ -2,17 +2,23 @@ There are two types of installations in Update Watcher:
 * **Auto-discovered installations**
 * **Manually added installations**
 
+  
+
 ***
 
 ## 🔃 Auto-discovered installations
 
 They are discovered via Windows registry and are considered volatile. 
 
-It is not possible change API parameters for them - so all auto-discovered installations are grayed out in **Configuration**.
+Thus it's not possible to change API parameters for them - so all auto-discovered installations are grayed out in **Configuration**.
+
+  
 
 If you need to override settings for auto-discovered installation, you can also add other custom installation with the same path. 
 
 > 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
+
+  
 
 ***
 
@@ -22,8 +28,12 @@ Since they are non-volatile (persistent), it is possible to set API parameters f
 
 You can use them either to override auto-discovered installations, or to check for updates for installations that are not auto-discovered (like unzipped ones).
 
+  
+
 They are added by the corresponding buttons in **Configuration**:
 ![buttons](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/config_lower_buttons.png)
+
+  
 
 There are two types of manually-added installations:
 
@@ -33,6 +43,8 @@ There are two types of manually-added installations:
 The latter can be used, for instance, to track releases extracted from ZIP files; or to override auto-discovered installations.
 
 ⚠ Please keep in mind that you have to update path manually if it changes.
+
+  
 
 
 ***
@@ -47,6 +59,8 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 2. **Un-check the manual instance**. _Now both (auto-discovered and manually added) installations will be omitted during update check._
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/unset_one_of_automatic_instances.gif)
+
+  
 
 ***
 
