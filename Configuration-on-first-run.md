@@ -8,6 +8,12 @@
 ![Auto_Discovery](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/autodiscovery_settings.png)
 > Please note that only MSI-installed JDKs/JREs can be discovered (because only MSIs add corresponding registry keys automatically)
 
+**That's all!**
+
+##
+
+But, if you want more control, you can do the following:
+
 
 3. `[optional]` Add other directories with AdoptOpenJDK installations. This may be **JAVA_HOME** environment variable _(queried at the time of each app launch)_ or other **custom directories** *(for instance, with releases extracted from ZIP files; please keep in mind that you have to update path manually if it changes)*: 
 ![Buttons](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/config_lower_buttons.png)
