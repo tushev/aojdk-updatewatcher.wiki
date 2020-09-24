@@ -1,15 +1,11 @@
 1. It is recommended to turn on **Check for AdoptOpenJDK updates on Logon**. 
 > If you want another schedule, turn this on and press Edit task to configure it as desired.
-
-![Check for AdoptOpenJDK updates on Logon](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/check_on_logon.png)
-
-
 2. It is recommended to turn on automatic discovery of AdoptOpenJDK installations:
-![Auto_Discovery](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/autodiscovery_settings.png)
 > Please note that only MSI-installed JDKs/JREs can be discovered (because only MSIs add corresponding registry keys automatically)
 
 **That's all!**
 
+![First run](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/first_run_config_example.gif)
 ##
 
 But, if you want more control, you can do the following:
