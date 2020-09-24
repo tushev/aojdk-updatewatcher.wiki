@@ -26,7 +26,7 @@ If you (_for some strong reason_) still need to change settings for an auto-disc
 
 ## 🛠 Manually added (custom) installations
 
-Since they are non-volatile (persistent), it is possible to set API parameters for them.
+Since they are **non-volatile** (persistent), it is possible to set API parameters for them.
 
 You can use them either to override auto-discovered installations, or to check for updates for installations that are not auto-discovered (like unzipped ones).
 
