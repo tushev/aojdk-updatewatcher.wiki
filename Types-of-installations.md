@@ -16,7 +16,7 @@ Thus it's not possible to change API parameters for them - so all auto-discovere
 
   
 
-If you (_for some strong reason_) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so, just add custom installation with the same path ([like here](#-usage-scenario-disable-one-of-auto-discovered-installations)). 
+If you (_for some strong reason_) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so, just add custom installation with the same path ([like here](#-usage-scenario-disable-updates-check-for-one-of-auto-discovered-installations)). 
 
 > 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
 
