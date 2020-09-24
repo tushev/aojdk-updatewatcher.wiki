@@ -16,7 +16,7 @@ Thus it's not possible to change API parameters for them - so all auto-discovere
 
   
 
-If you (for some reason) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so, also add custom installation with the same path ([like here]()). 
+If you (for some reason) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so, also add custom installation with the same path ([like here](#-usage-scenario-disable-one-of-auto-discovered-installations)). 
 
 > 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
 
@@ -32,15 +32,15 @@ You can use them either to override auto-discovered installations, or to check f
 
   
 
-They are added by the corresponding buttons in **Configuration**:
+They can be added by the corresponding buttons in **Configuration**:
 ![buttons](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/config_lower_buttons.png)
 
   
 
 There are two types of manually-added installations:
 
-* **JAVA_HOME** environment variable - single instance. Environment variable value is queried at the time of app launch
-* Custom directories 
+* **JAVA_HOME** environment variable - single instance only. Environment variable value is queried at the time of app launch.
+* **Custom directory (path)** entry 
 
 The latter can be used, for instance, to track releases extracted from ZIP files; or to override auto-discovered installations.
 
