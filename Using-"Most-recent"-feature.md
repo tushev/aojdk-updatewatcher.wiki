@@ -12,7 +12,7 @@ Thus, "Most recent" feature can be used only with **Manually added installations
 In order to use "Most recent" feature, most likely scenario will be like:
 
 1. Make sure JAVA_HOME environment variable is set to the necessary release
-2. Add JAVA_HOME instance to the list of installation
+2. Add JAVA_HOME instance to the list of installations
 3. Set **API/Major version** to desired value
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/JAVA_HOME_LTS.gif)
