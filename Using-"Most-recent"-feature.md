@@ -17,3 +17,6 @@ In order to use "Most recent" feature, most likely scenario will be like:
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/JAVA_HOME_LTS.gif)
 
+  
+
+> **Note how JAVA_HOME instance overrides auto-discovered one** (this happens because manually added entry has the same path as auto-discovered entry)
