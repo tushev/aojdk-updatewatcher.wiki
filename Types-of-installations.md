@@ -48,7 +48,7 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 
 ⚠ Please keep in mind that you have to update path manually if it changes.
 
-⚠ Please keep in mind that if **JAVA_HOME** installation significantly changes (i.e., 8 → 11, or JRE → JDK), you should update API parameters manually. <br>_(because the app cannot decide whether this is intended or not)._ You can use `Detect (reset) API settings for selected` button to do it.
+⚠ Please keep in mind that if **JAVA_HOME** installation significantly changes (i.e., 8 → 11, or JRE → JDK), you should update API parameters manually. _(because the app cannot decide whether this is intended or not)._<br> You can use `Detect (reset) API settings for selected` button to do it.
 
   
 
