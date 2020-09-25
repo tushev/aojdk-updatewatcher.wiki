@@ -24,3 +24,6 @@ If you find this app useful, stars are appreciated :) [![GitHub stars](https://i
 * [❓ Usage scenario: Disable updates check for one of auto-discovered installations](https://github.com/tushev/aojdk-updatewatcher/wiki/Types-of-installations#-usage-scenario-disable-updates-check-for-one-of-auto-discovered-installations)
 * [❓ Usage scenario: Use Most recent feature](https://github.com/tushev/aojdk-updatewatcher/wiki/Using-%22Most-recent%22-feature)
 * [❓ Usage scenario: How to skip (and revert skipped) releases](https://github.com/tushev/aojdk-updatewatcher/wiki/Skipping-releases)
+
+##
+* [🔕 Known not-a-bugs](https://github.com/tushev/aojdk-updatewatcher/wiki/Known-not-a-bugs)
