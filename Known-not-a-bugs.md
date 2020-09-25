@@ -7,8 +7,10 @@
 * If you add another _new (pending) installation_ entry/entries to list **while the app is updating/installing releases**, all these entries will be discarded once the ongoing process finishes. Please **do one thing at a time**.
 
 ##
-* For manually added installations that were released prior to Sep 16 2020, it may be not always possible to detect build number. 
+* For manually added installations that were released [prior to Sep 16 2020](https://github.com/AdoptOpenJDK/openjdk-build/pull/2049), it may be not always possible to detect build number. 
 
-If local build number cannot be detected, it will be ignored when checking for new versions: the updater will compare only AA.BB.CC version literals, not AA.BB.CC+NUM. Thus you may miss update, say, from `8.0.265+1` to `8.0.265+2` - for manually added installations.
+> Build number is +NUM part of AA.BB.CC+NUM version, i.e., for release ver. `8.0.265+2` build number is `2`.
 
-It is highly recommended to use automatic discovery (which detects build numbers) for releases downloaded and installed prior to 16 September 2020.
+**If local build number cannot be detected, it will be ignored** when checking for new versions: the updater will compare only AA.BB.CC version literals, not AA.BB.CC+NUM. **Thus you may miss an update**, say, from `8.0.265+1` to `8.0.265+2` - for manually added installations.
+
+**It is highly recommended to use automatic discovery** (which detects build numbers) for releases downloaded and installed prior to 16 September 2020.
