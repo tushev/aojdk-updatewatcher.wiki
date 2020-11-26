@@ -1,14 +1,17 @@
 These scripts are sample scripts that could be used for postinstall automation of various tasks.
 
-⚠ **USE THEM AT YOUR OWN RISK** ⚠
+⚠ **USE THEM AT YOUR OWN RISK** ⚠. They may or may not suit you. Some of them contain potentially dangerous commands, like deleting directories. Regard them as boilerplates for your own script, not as final solutions.
 
 ℹ Improvements are welcome. Open a new issue for this.
 
 <hr>
 
-### Update junction directory to the lates 
+### Update junction directory to the last found AdoptOpenJDK in registry
 
-It will give you two variables: `candidate_JDK` and `candidate_JRE` (not necessary the highest version ones, just the last encountered in the registry).
+This script allows for automatic update of junction directory.
+Junction directory scheme allows for automatic pickup of the recently updated versions, without OS restart to propagate changes in environment variables.
+
+The script will give you two variables: `candidate_JDK` and `candidate_JRE` (not necessary the highest version ones, just the last encountered in the registry).
 
 ⚠ May not work correctly if you have more than one installation of the same feature version (say, 11), same image type (say, JDK), but with different versions (say, you have two installations `11.0.9+1` and `11.0.9.1+1` - in this case this very script will not suit you). Improvements are welcome. Open a new issue for this.
 
