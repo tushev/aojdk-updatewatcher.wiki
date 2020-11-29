@@ -25,3 +25,4 @@ The newer version includes all the supported parameters from the previous versio
 * `-forcesettask` - silently delete scheduled task, if present. Regardless of previous step, silently install new scheduled task (with the actual path to the invoked instance of `AJUpdateWatcher.exe`). Exit immediately after.
 * `-settask_askifnonconsistent` - if there is a scheduled task installed, and its path does not point to the invoked instance of `AJUpdateWatcher.exe`, ask user whether they want to update the scheduled task. If there was no scheduled task installed,  silently install one (with the actual path to the invoked instance of `AJUpdateWatcher.exe`). Exit immediately after.
 * `-explicitcheck` - run background check for updates, show a message with results anyway. *Since 2.0.1.0, this is the default behavior of the corresponding start menu shortcut*. Exit immediately after.
+
