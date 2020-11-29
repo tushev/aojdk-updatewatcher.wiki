@@ -19,4 +19,7 @@ The command line may look like:
 #### As of version 2.0.1, the following parameters are supported:
 
 * `INSTALLFOLDER=X:\path` Provides the default installation path. **This path may be overridden** during install process if an older installation is discovered.
-* `FORCEINSTALLFOLDER=X:\forced\path` This will force installation to the specified directory, overriding any paths discovered by an older installation. The older installation will be removed, and after that the new package will be installed.
+* `FORCEINSTALLFOLDER=X:\forced\path` This will force installation to the specified directory, overriding any paths discovered by an older installation. 
+The older installation will be removed, and after that the new package will be installed.
+* `KEEPTASK="ASK"`  **[Uninstall]** Ask whether the uninstaller should remove scheduled task, if present. Does not work during upgrades.
+* `KEEPTASK="KEEP"` **[Uninstall]** Force the uninstaller to keep scheduled task, if present. Does not work during upgrades. By default, the scheduled task is removed during uninstall.
