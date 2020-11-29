@@ -14,3 +14,6 @@
 **If local build number cannot be detected, it will be ignored** when checking for new versions: the updater will compare only AA.BB.CC version literals, not AA.BB.CC+NUM. **Thus you may miss an update**, say, from `8.0.265+1` to `8.0.265+2` - for manually added installations.
 
 **It is highly recommended to use automatic discovery** (which detects build numbers) for releases downloaded and installed prior to 16 September 2020.
+
+##
+* Update from version `11.0.9+11` to `11.0.9.1+1` does not remove `11.0.9+11`, instead `11.0.9.1+1` **installs alongside, resulting in "duplicate" installs**. The MSI features like `JAVA_HOME` are not kept.<br>While this is an issue, **is not an issue with this Updater**, but with AdoptOpenJDK MSIs themselves in particular and MSI Upgrade mechanism in general: https://adoptopenjdk.net/installation.html#installers, see *Upgrade limitation* section.<br>As a solution, AdoptOpenJDK project suggests `Either keep both installations or uninstall the older one`.
