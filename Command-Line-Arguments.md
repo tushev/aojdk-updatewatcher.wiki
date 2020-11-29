@@ -1,0 +1,27 @@
+⚠ Currently, you can specify **ONLY ONE** command line parameter, which##  is **CASE SENSITIVE**. This restriction is temporary and most likely will be changed in the future.
+
+The command line may look like:
+* AJUpdateWatcher.exe -config`
+* AJUpdateWatcher.exe -forcesettask`
+
+## Supported parameters:
+
+The newer version includes all the supported parameters from the previous version + its own ones.
+
+#### 1.0.0.0
+
+* no parameters - run silent background check for updates if the app is configured. A message will be shown on first run.
+* `-config` - open configuration window.
+
+#### 2.0.0.0
+
+* no parameters - run silent background check for updates if the app is configured AND there are any configured installations to check. A message will be shown on first run or if N consequent errors were encountered during background checks for updates.
+* `-deletetask` - delete scheduled task. Show a MessageBox is task has been deleted (i.e., there was a task installed).
+* `-askdeletetask` - if there is a scheduled task installed, ask user whether they want to delete it.
+
+#### 2.0.1.0
+
+* `-silentlydeletetask` - delete scheduled task. Do not show any messages at all.
+* `-forcesettask` - silently delete scheduled task, if present. Regardless of previous step, silently install new scheduled task (with the actual path to invoked `AJUpdateWatcher.exe`.
+* `-settask_askifnonconsistent` - if there is a scheduled task installed, and its path does not point to invoked `AJUpdateWatcher.exe`, ask user whether they want to update the scheduled task. If there was no cheduled task installed,  silently install on (with the actual path to invoked `AJUpdateWatcher.exe`.
+* `-explicitcheck` - run background check for updates, show a message with results anyway.
