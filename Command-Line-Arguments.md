@@ -15,7 +15,7 @@ The newer version includes all the supported parameters from the previous versio
 
 #### 2.0.0.0
 
-* no parameters - run silent background check for updates if the app is configured AND there are any configured installations to check. A message will be shown on first run or if N consequent errors were encountered during background checks for updates.
+* no parameters - run silent background check for updates if the app is configured AND there are any configured installations to check. A message will be shown on first run or if [N consequent errors](https://github.com/tushev/aojdk-updatewatcher/wiki/%E2%9A%A0-Advanced-configuration#set-n-for-warning-if-n-last-consecutive-update-checks-were-unsuccessful) were encountered during background checks for updates.
 * `-deletetask` - delete scheduled task. Show a MessageBox is task has been deleted (i.e., there was a task installed).
 * `-askdeletetask` - if there is a scheduled task installed, ask user whether they want to delete it.
 
