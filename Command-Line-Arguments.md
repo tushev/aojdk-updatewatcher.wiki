@@ -1,4 +1,4 @@
-⚠ Currently, you can specify **ONLY ONE** command line parameter, which##  is **CASE SENSITIVE**. This restriction is temporary and most likely will be changed in the future.
+⚠ Currently, you can specify **ONLY ONE** command line parameter, which  is **CASE SENSITIVE**. This restriction is temporary and most likely will be changed in the future.
 
 The command line may look like:
 * AJUpdateWatcher.exe -config`
