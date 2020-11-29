@@ -1,4 +1,4 @@
-## Basic  algorithm
+## Basic app algorithm
 
 When `AJUpdateWatcher.exe` is started, it performs the following steps:
 
@@ -13,5 +13,5 @@ When `AJUpdateWatcher.exe` is started, it performs the following steps:
       1. On the first run *or on start menu shortcut (since 2.0.1.0)* => Show message that there are no updates
       2. On the second and further invocations *(or on start menu shortcut, pre-2.0.1.0)* => Silently terminate
 
-So, if you click on the `.exe` and nothing happens - this is OK, this is not a bug. It means that the app went through the path `1 → 6 → ii → b`. There were no updates, and there are no other messages to show.
+So, if you click on the `.exe` and nothing happens - this is OK, this is not a bug. It means that the app went through the following steps: `1 → 6 → ii → b`. There were no updates, and there are no other messages to show, so nothing is shown.
 
