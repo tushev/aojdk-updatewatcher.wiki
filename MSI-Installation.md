@@ -13,7 +13,7 @@ If you change installation path during upgrade, the scheduled task will not be c
 Apart from [standard `msiexec` parameters](https://docs.microsoft.com/en-us/windows/win32/msi/standard-installer-command-line-options), the MSI packages support some extra parameters for more control during installation process.
 
 The command line may look like:
-* `msiexec.exe /i AJUpdateWatcher-2.0.1.0-setup.msi INSTALLFOLDER=X:\path`
+* `msiexec.exe /i AJUpdateWatcher-2.0.1.0-setup.msi INSTALLFOLDER=X:\path SETTASK=2`
 * `msiexec.exe /x AJUpdateWatcher-2.0.1.0-setup.msi KEEPTASK="ASK"`
 
 
@@ -24,3 +24,5 @@ The command line may look like:
 The older installation will be removed, and after that the new package will be installed.
 * `KEEPTASK="ASK"`  **[Uninstall]** Ask whether the uninstaller should remove scheduled task, if present. Does not work during upgrades.
 * `KEEPTASK="KEEP"` **[Uninstall]** Force the uninstaller to keep scheduled task, if present. Does not work during upgrades. By default, the scheduled task is removed during uninstall.
+* `SETTASK=1` Setup scheduled task, ask user on conflicts. Calls `AJUpdateWatcher.exe` with [-settask_askifnonconsistent](https://github.com/tushev/aojdk-updatewatcher/wiki/Command-Line-Arguments) argument.
+* `SETTASK=2` Force set scheduled task (removing all conflicting items). Calls `AJUpdateWatcher.exe` with [-forcesettask](https://github.com/tushev/aojdk-updatewatcher/wiki/Command-Line-Arguments) argument.
