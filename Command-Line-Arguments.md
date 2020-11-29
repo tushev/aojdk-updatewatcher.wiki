@@ -4,22 +4,22 @@ The command line may look like:
 * `AJUpdateWatcher.exe -config`
 * `AJUpdateWatcher.exe -forcesettask`
 
-## Supported parameters:
+## Supported parameters
 
 The newer version includes all the supported parameters from the previous version + its own ones.
 
-#### 1.0.0.0
+#### Since v. 1.0.0.0
 
 * no parameters - run silent background check for updates if the app is configured. A message will be shown on first run.
 * `-config` - open configuration window.
 
-#### 2.0.0.0
+#### Since v. 2.0.0.0
 
 * no parameters - run silent background check for updates if the app is configured AND there are any configured installations to check. A message will be shown on first run or if [N consequent errors](https://github.com/tushev/aojdk-updatewatcher/wiki/%E2%9A%A0-Advanced-configuration#set-n-for-warning-if-n-last-consecutive-update-checks-were-unsuccessful) were encountered during background checks for updates.
 * `-deletetask` - delete scheduled task. Show a MessageBox is task has been deleted (i.e., there was a task installed). Exit immediately after.
 * `-askdeletetask` - if there is a scheduled task installed, ask user whether they want to delete it. Exit immediately after.
 
-#### 2.0.1.0
+#### Since v. 2.0.1.0
 
 * `-silentlydeletetask` - delete scheduled task. Do not show any messages at all. Exit immediately after.
 * `-forcesettask` - silently delete scheduled task, if present. Regardless of previous step, silently install new scheduled task (with the actual path to the invoked instance of `AJUpdateWatcher.exe`). Exit immediately after.
