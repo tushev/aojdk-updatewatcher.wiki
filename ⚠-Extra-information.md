@@ -1,3 +1,5 @@
+ℹ These notes are mostly a self-reminder, however, they may be useful to others.
+
 ## Basic app algorithm
 
 When `AJUpdateWatcher.exe` is started, it performs the following steps:
@@ -14,4 +16,29 @@ When `AJUpdateWatcher.exe` is started, it performs the following steps:
       2. On the second and further invocations *(or on start menu shortcut, pre-2.0.1.0)* => Silently terminate
 
 So, if you click on the `.exe` and nothing happens - this is OK, this is not a bug. It means that the app went through the following steps: `1 → 6 → ii → b`. There were no updates, and there are no other messages to show, so nothing is shown.
+
+## Update check algorithm
+
+There are two [types of installations](https://github.com/tushev/aojdk-updatewatcher/wiki/Types-of-installations): manually configured ones and auto-discovered.
+
+Every time the app checks for the updates, if performs the following steps:
+
+1. Get a fresh list of auto-discovered at this very moment installations (via Windows Registry). *In Configuration Window, this happens only when setting the checkboxes, on start, or on UpdatesInstallationComplete event.*
+2. Get a list of user-configured updates. Check if some of these override some auto-discovered ones.
+3. For each `enabled` (by checkbox) installation:
+   1. Try to obtain local version:
+      1. For auto-discovered installations, get `MSIRevision` field via Registry, all other fields - via `release` file *(as described below)*.
+      2. For manually-added installations, get all fields from `release` file: process `JAVA_VERSION → FULL_VERSION → SEMANTIC_VERSION` fields, if present. Parse them, fill fields.
+   2. Get `latest` version from API.
+   3. If latest version is not marked as `skipped` by user, compare local and API versions:
+      1. Major (Feature)
+      2. Minor (Interim)
+      3. Security (Update)
+      4. Either compare
+         * `local:MSIRevision` vs `api:semver.build` - if `MSIRevision` is present
+         * Or continue comparing - if `MSIRevision` is not available:
+           1. Patch
+           2. Build
+           3. AdoptBuild
+   4. If API version is newer, suggest to update.
 
