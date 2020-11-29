@@ -13,7 +13,8 @@ If you change installation path during upgrade, the scheduled task will not be c
 Apart from [standard `msiexec` parameters](https://docs.microsoft.com/en-us/windows/win32/msi/standard-installer-command-line-options), the MSI packages support some extra parameters for more control during installation process.
 
 The command line may look like:
-`msiexec.exe /i AJUpdateWatcher-2.0.1.0-setup.msi INSTALLFOLDER=X:\path`
+* `msiexec.exe /i AJUpdateWatcher-2.0.1.0-setup.msi INSTALLFOLDER=X:\path`
+* `msiexec.exe /x AJUpdateWatcher-2.0.1.0-setup.msi KEEPTASK="ASK"`
 
 
 #### As of version 2.0.1, the following parameters are supported:
