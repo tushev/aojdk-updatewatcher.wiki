@@ -7,7 +7,8 @@ During upgrade, the installer normally will not remove the scheduled task for ch
 The same is true for upgrading from older, Inno-based `.exe` installers. 
 
 If you change installation path during upgrade, the scheduled task will not be changed by installer. However, on the next launch of configuration window, the updater will check whether the scheduled task points to this very instance:
-**`(ADD-IMAGE)`**
+
+![](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/scheduler-consistency-check.png)
 
 ## MSI Parameters
 Apart from [standard `msiexec` parameters](https://docs.microsoft.com/en-us/windows/win32/msi/standard-installer-command-line-options), the MSI packages support some extra parameters for more control during installation process.
