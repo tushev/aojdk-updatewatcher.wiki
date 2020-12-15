@@ -30,7 +30,7 @@ The newer version includes all the supported parameters from the previous versio
 
 🔔 All arguments now can be called with `--` or `/` prefixes. This means that `/explicitcheck`, `--explicitcheck` will do the same thing. For backwards compatibility, single-dash options like `-explicitcheck` will continue to be supported.
 
-🔔 All arguments now **CASE INSENSITIVE**. It is also possible to specify multiple arguments, although they will be executed in accordance with priorities.<br>Avoid specifying multiple parameters from the same logical group (like `-deletetask` and `-askdeletetask` - this behavior may lead to unexpected results).
+🔔 All arguments now **CASE INSENSITIVE**. It is also possible to specify multiple arguments, although they will be executed in accordance with priorities.<br>Avoid specifying multiple parameters from the same logical group (like `-deletetask -askdeletetask` - this may lead to unexpected results).
 
 🔔 Command line priorities are introduced. Currently they are:<br>`(deletetask|askdeletetask|silentlydeletetask) > (forcesettask|settask_askifnonconsistent) > (config) > (explicitcheck) > [no args]`
 <br>*This means that if you run `AJUpdateWatcher.exe /config --explicitcheck`, you will get configuration window only, and not check for updates window.*
