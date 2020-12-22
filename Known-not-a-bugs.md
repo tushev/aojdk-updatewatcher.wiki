@@ -3,7 +3,7 @@
 * [**JAVA_HOME** value is not updated in UI when changed](#java_home-is-not-updated)
 * [The configuration app **continiously** reminds you to turn on scheduled task (even if you opted out before)](#turn-on-scheduled-task-reminder)
 * [Build number not detected](#build-number-not-detected)
-* [Update resulted in duplicate installation of AdoptOpenJDK](#update-kept-old-version-unstalled-i-have-two-jdksjres-new-and-old-now)
+* [Update resulted in duplicate installation of AdoptOpenJDK](#update-left-old-version-installed-as-well-i-have-two-jdksjres-new-and-old-now)
 * [Icons missing in EOL versions of Windows](#icons-missing-in-eol-versions-of-windows)
 
 ##
@@ -28,7 +28,7 @@
 
 **It is highly recommended to use automatic discovery** (which detects build numbers) for releases downloaded and installed prior to 16 September 2020.
 
-### Update kept old version unstalled, I have two JDKs/JREs (new and old) now
+### Update left old version installed as well, I have two JDKs/JREs (new and old) now
 * Update from version `11.0.9+11` to `11.0.9.1+1` does not remove `11.0.9+11`, instead `11.0.9.1+1` **installs alongside, resulting in "duplicate" installs**. The MSI features like `JAVA_HOME` are not kept.<br>While this is an issue, **is not an issue with this Updater**, but with AdoptOpenJDK MSIs themselves in particular and MSI Upgrade mechanism in general: https://adoptopenjdk.net/installation.html#installers, see *Upgrade limitation* section.<br>As a solution, AdoptOpenJDK project suggests `Either keep both installations or uninstall the older one`.
 
 ### Icons missing in EOL versions of Windows 
