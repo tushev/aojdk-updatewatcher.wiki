@@ -17,3 +17,6 @@
 
 ##
 * Update from version `11.0.9+11` to `11.0.9.1+1` does not remove `11.0.9+11`, instead `11.0.9.1+1` **installs alongside, resulting in "duplicate" installs**. The MSI features like `JAVA_HOME` are not kept.<br>While this is an issue, **is not an issue with this Updater**, but with AdoptOpenJDK MSIs themselves in particular and MSI Upgrade mechanism in general: https://adoptopenjdk.net/installation.html#installers, see *Upgrade limitation* section.<br>As a solution, AdoptOpenJDK project suggests `Either keep both installations or uninstall the older one`.
+
+##
+* **Icons [may be missing](https://github.com/tushev/aojdk-updatewatcher/issues/7) in Windows 7/8**. This is caused by the fact that Segoe MDL2 Assets font (that provides icons) is missing in Windows 7/8. Unfortunately, I'm not aware whether Microsoft licensing terms allow installing that font on legacy versions of Windows.
