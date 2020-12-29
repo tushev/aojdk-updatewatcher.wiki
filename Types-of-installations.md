@@ -16,7 +16,9 @@ Thus it's not possible to change API parameters for them - so all auto-discovere
 
   
 
-If you (_for some strong reason_) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so, just add custom installation with the same path ([like here](#-usage-scenario-disable-updates-check-for-one-of-auto-discovered-installations)). 
+If you (_for some strong reason_) still need to change settings for an auto-discovered installation, then you have to **override** it. To do so:
+* either use context menu _(since v. 2.0.2)_
+* or just add custom installation with the same path ([like here](#-usage-scenario-disable-updates-check-for-one-of-auto-discovered-installations)). 
 
 > 👉 If any user-added installation will have the same path as an auto-discovered one, user-added settings will be preferred, and auto-discovered - ignored.
 
@@ -58,6 +60,14 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 
 ## ❓ Usage scenario: disable updates check for one of auto-discovered installations
 
+* _Since v. 2.0.2_, **just use context menu for this**:
+
+![context_menu_for_autodiscovered_instance](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/context_menu_for_autodiscovered_instance.png)
+
+It will create user override for an auto-discovered instance, and then disable check for updates for this override.
+
+<details>
+<summary>Before 2.0.2, you have to do this... _(click to expand)_</summary>
 
 **To disable updates check for one of auto-discovered installations:**
 1. Add custom entry **with path that corresponds to one of auto-discovered instances you want to disable**. _Note that auto-discovered instance is now disabled (no checkmark). It is overridden by user-added custom entry._
@@ -66,7 +76,7 @@ The latter can be used, for instance, to track releases extracted from ZIP files
 
 ![GIF](https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/unset_one_of_automatic_instances.gif)
 
-  
+</details>
 
 ***
 
