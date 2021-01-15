@@ -26,7 +26,7 @@ The newer version includes all the supported parameters from the previous versio
 * `-settask_askifnonconsistent` - if there is a scheduled task installed, and its path does not point to the invoked instance of `AJUpdateWatcher.exe`, ask user whether they want to update the scheduled task. If there was no scheduled task installed,  silently install one (with the actual path to the invoked instance of `AJUpdateWatcher.exe`). Exit immediately after.
 * `-explicitcheck` - run background check for updates, show a message with results anyway. *Since 2.0.1.0, this is the default behavior of the corresponding start menu shortcut*. Exit immediately after.
 
-#### Since v. 2.0.2.0 (not released yet)
+#### Since v. 2.0.2
 
 🔔 All arguments now can be called with `--` or `/` prefixes. This means that `/explicitcheck`, `--explicitcheck` will do the same thing. For backwards compatibility, single-dash options like `-explicitcheck` will continue to be supported.
 
