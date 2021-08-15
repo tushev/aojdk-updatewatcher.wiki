@@ -2,15 +2,19 @@
 <tr border="0" style="border: none;"><td>
 <img src="https://raw.githubusercontent.com/tushev/aojdk-updatewatcher/master/docs/logo.200x189.png" style=" vertical-align: middle;">
 </td><td>
-<h1>Update Watcher for AdoptOpenJDK</h1> 
+<h1>Update Watcher for AdoptOpenJDK*</h1> 
 <h2>Welcome to wiki!</h2>
 </td></tr></table>
 
 If you find this app useful, stars are appreciated :) [![GitHub stars](https://img.shields.io/github/stars/tushev/aojdk-updatewatcher.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/tushev/aojdk-updatewatcher/stargazers/)
 
+(\*) The updater supports AdoptOpenJDK, Eclipse Temurin™ and/or IBM® Semeru® Open Edition releases.<br>
+*It is still branded as Update Watcher for AdoptOpenJDK.
+Rebranding and/or API change, will (possibly) happen in the future.*
+
 ## 💡 Key ideas
 
-* The updater tries to list all AdoptOpenJDK installations on your machine - automatically
+* The updater tries to list all AdoptOpenJDK, Eclipse Temurin™ and/or IBM® Semeru® Open Edition installations on your machine - automatically
 * Every time it launches (i.e., scheduled on logon), it checks for updates in background
 * If there are new versions, you will be notified
 * **For advanced users:** It also provides a lot of manual controls - but they require some fine-tuning. Just read the tooltips, there are tons of them.
