@@ -35,10 +35,20 @@ Every time the app checks for the updates, if performs the following steps:
       2. Minor (Interim)
       3. Security (Update)
       4. Either compare
-         * `local:MSIRevision` vs `api:semver.build` - if `MSIRevision` is present
-         * Or continue comparing - if `MSIRevision` is not available:
+         * `local:MSIRevision` vs `api:semver.build` - if `MSIRevision` is present **and only if API version is newer** *(added in `2.0.3`)*
+         * Or continue comparing:
            1. Patch
            2. Build
            3. AdoptBuild
    4. If API version is newer, suggest to update.
 
+## Registry keys
+The following registry keys are enumerated - in both `x32` and `x64` registry views and in both `HKEY_LOCAL_MACHINE` and `HKEY_CURRENT_USER`:
+* SOFTWARE\AdoptOpenJDK
+* SOFTWARE\Eclipse Foundation
+* SOFTWARE\Temurin
+* SOFTWARE\Semeru
+
+https://github.com/tushev/aojdk-updatewatcher/blob/master/src/Classes/Adoptium/AdoptiumInstallationsDiscoverer.cs#L21
+
+![registry](https://user-images.githubusercontent.com/18406797/129487489-98b26865-d57a-4719-9200-d183b2a2f00d.png)
