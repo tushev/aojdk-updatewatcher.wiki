@@ -51,4 +51,4 @@ The following registry keys are enumerated - in both `x32` and `x64` registry vi
 
 https://github.com/tushev/aojdk-updatewatcher/blob/master/src/Classes/Adoptium/AdoptiumInstallationsDiscoverer.cs#L21
 
-![registry](https://user-images.githubusercontent.com/18406797/129487489-98b26865-d57a-4719-9200-d183b2a2f00d.png)
+![registry](https://user-images.githubusercontent.com/18406797/129487526-26c02494-55e1-4c89-a15e-1a2d88e77281.png)
