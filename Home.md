@@ -4,6 +4,9 @@
 </td><td>
 <h1>Update Watcher for AdoptOpenJDK*</h1> 
 <h2>Welcome to wiki!</h2>
+
+[📥 Download latest version](https://github.com/tushev/aojdk-updatewatcher/releases/)
+
 </td></tr></table>
 
 If you find this app useful, stars are appreciated :) [![GitHub stars](https://img.shields.io/github/stars/tushev/aojdk-updatewatcher.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/tushev/aojdk-updatewatcher/stargazers/)
