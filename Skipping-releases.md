@@ -1,4 +1,4 @@
-> Sometimes you may encounter an 'update loop' - when updater suggest you to install the very same JDK/JRE version you already have.<br>This happens due to the lack of metadata on the local side - for example, version `17.0.9+9.1` looks **exactly **like `17.0.9+9` from updater's POV.
+> Sometimes you may encounter an 'update loop' - when updater suggest you to install the very same JDK/JRE version you already have. This happens due to the lack of metadata on the local side - for example, version `17.0.9+9.1` looks **exactly** like `17.0.9+9` from updater's POV.
 
 In such cases (or probably some others), you may want to skip a release, and be notified when the next one arrives.
 
